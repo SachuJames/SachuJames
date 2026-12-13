@@ -77,31 +77,21 @@ Currently building **DoomVouch**, a tool that checks whether an API's error mess
 
 ---
 
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="25"> Tech Stack
+## 🧰 Tech Stack
 
-### 💻 Languages
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,rust,go,ts,js,java,solidity" />
-</div>
+**Languages** &nbsp; `Python` `C++` `Rust` `Go` `TypeScript` `JavaScript` `Java` `Solidity`
 
-### 🚀 Backend & Frontend
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,nestjs,express,spring,react,tailwind" />
-</div>
+**Backend** &nbsp; `FastAPI` `Node.js` `NestJS` `Express` `Spring Boot`
 
-### 🗄️ Databases & Cache
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=postgresql,redis" />
-</div>
+**Frontend** &nbsp; `React` `Tailwind CSS`
 
-### 🛠️ DevOps & Tools
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,nginx,linux,git,github" />
-</div>
+**Data** &nbsp; `PostgreSQL` `Redis` `Redis Streams`
 
-<div align="center">
-Working with Solana and Anchor, the XRP Ledger, Redis Streams, and Prometheus day to day.
-</div>
+**Platform** &nbsp; `Docker` `Kubernetes` `Helm` `Terraform` `Prometheus` `Nginx` `Linux`
+
+**Web3** &nbsp; `Solana` `Anchor` `Foundry` `XRPL` `web3.py`
+
+Day to day that mostly means Python and TypeScript services, C++ and Rust where latency matters, and Postgres and Redis underneath almost everything.
 
 ---
 
@@ -123,30 +113,21 @@ Open:
 
 ---
 
-## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="25"> Connect & Collaborate
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
-</div>
+## 👋 Connect
 
 <div align="center">
 
-### 💬 Let's Build Something Solid
+Open to backend and distributed systems roles, especially in Web3, fintech, and trading infrastructure. Remote, with late afternoon and evening IST overlap for US teams.
 
-**Open to:**
- ⚙️ Backend and distributed systems roles
- ⛓️ Web3, fintech, and trading infrastructure work
- 🌐 Open source collaboration
- 💼 Remote roles, with late afternoon and evening IST overlap for US teams
+<br/>
 
-</div>
+[![GitHub](https://img.shields.io/badge/GitHub-SachuJames-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SachuJames)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sachu%20James-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sachu-li)
+[![Portfolio](https://img.shields.io/badge/Portfolio-sachu--james.vercel.app-14b8a6?style=for-the-badge&logo=vercel&logoColor=white)](https://sachu-james.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-sachujames15543%40gmail.com-333333?style=for-the-badge&logo=gmail&logoColor=red)](mailto:sachujames15543@gmail.com)
 
----
+<br/>
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="400">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:0e7490,100:0a0a0f&height=110&section=footer&animation=fadeIn" width="100%"/>
 
-  ### 🚀 "First, solve the problem. Then, write the code." - John Johnson
-
-  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100">
 </div>
