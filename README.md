@@ -28,7 +28,7 @@ Backend engineer based in Kerala, India, working on trading infrastructure, dist
 
 Currently building **DoomVouch**, a tool that checks whether an API's error messages are telling the truth: inject a known failure, read what the app claims went wrong, then verify the claim against evidence.
 
-<img align="right" alt="Distributed systems" width="340" src="assets/about.gif">
+<img align="right" alt="Distributed systems" width="340" src="assets/orderbook.gif">
 
 ### 🎯 What I'm Up To
 - 🔭 Building **trading infrastructure**: matching engines, feed handlers, order books
