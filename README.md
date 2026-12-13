@@ -79,22 +79,33 @@ Currently building **DoomVouch**, a tool that checks whether an API's error mess
 
 ## 🧰 Tech Stack
 
-**Languages** &nbsp; `Python` `C++` `Rust` `Go` `TypeScript` `JavaScript` `Java` `Solidity`
+**Languages**
 
-**Backend** &nbsp; `FastAPI` `Node.js` `NestJS` `Express` `Spring Boot`
+<img src="https://img.shields.io/badge/Python-0a0a0f?style=flat-square&logo=python&logoColor=22d3ee" alt="Python"/> <img src="https://img.shields.io/badge/C%2B%2B-0a0a0f?style=flat-square&logo=cplusplus&logoColor=22d3ee" alt="C++"/> <img src="https://img.shields.io/badge/Rust-0a0a0f?style=flat-square&logo=rust&logoColor=22d3ee" alt="Rust"/> <img src="https://img.shields.io/badge/Go-0a0a0f?style=flat-square&logo=go&logoColor=22d3ee" alt="Go"/> <img src="https://img.shields.io/badge/TypeScript-0a0a0f?style=flat-square&logo=typescript&logoColor=22d3ee" alt="TypeScript"/> <img src="https://img.shields.io/badge/JavaScript-0a0a0f?style=flat-square&logo=javascript&logoColor=22d3ee" alt="JavaScript"/> <img src="https://img.shields.io/badge/Java-0a0a0f?style=flat-square&logo=openjdk&logoColor=22d3ee" alt="Java"/> <img src="https://img.shields.io/badge/Solidity-0a0a0f?style=flat-square&logo=solidity&logoColor=22d3ee" alt="Solidity"/>
 
-**Frontend** &nbsp; `React` `Tailwind CSS`
+**Backend**
 
-**Data** &nbsp; `PostgreSQL` `Redis` `Redis Streams`
+<img src="https://img.shields.io/badge/FastAPI-0a0a0f?style=flat-square&logo=fastapi&logoColor=22d3ee" alt="FastAPI"/> <img src="https://img.shields.io/badge/Node.js-0a0a0f?style=flat-square&logo=nodedotjs&logoColor=22d3ee" alt="Node.js"/> <img src="https://img.shields.io/badge/NestJS-0a0a0f?style=flat-square&logo=nestjs&logoColor=22d3ee" alt="NestJS"/> <img src="https://img.shields.io/badge/Express-0a0a0f?style=flat-square&logo=express&logoColor=22d3ee" alt="Express"/> <img src="https://img.shields.io/badge/Spring_Boot-0a0a0f?style=flat-square&logo=springboot&logoColor=22d3ee" alt="Spring Boot"/>
 
-**Platform** &nbsp; `Docker` `Kubernetes` `Helm` `Terraform` `Prometheus` `Nginx` `Linux`
+**Frontend**
 
-**Web3** &nbsp; `Solana` `Anchor` `Foundry` `XRPL` `web3.py`
+<img src="https://img.shields.io/badge/React-0a0a0f?style=flat-square&logo=react&logoColor=22d3ee" alt="React"/> <img src="https://img.shields.io/badge/Tailwind_CSS-0a0a0f?style=flat-square&logo=tailwindcss&logoColor=22d3ee" alt="Tailwind CSS"/>
+
+**Data**
+
+<img src="https://img.shields.io/badge/PostgreSQL-0a0a0f?style=flat-square&logo=postgresql&logoColor=22d3ee" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/Redis-0a0a0f?style=flat-square&logo=redis&logoColor=22d3ee" alt="Redis"/> <img src="https://img.shields.io/badge/Redis_Streams-0a0a0f?style=flat-square&logo=redis&logoColor=22d3ee" alt="Redis Streams"/>
+
+**Platform**
+
+<img src="https://img.shields.io/badge/Docker-0a0a0f?style=flat-square&logo=docker&logoColor=22d3ee" alt="Docker"/> <img src="https://img.shields.io/badge/Kubernetes-0a0a0f?style=flat-square&logo=kubernetes&logoColor=22d3ee" alt="Kubernetes"/> <img src="https://img.shields.io/badge/Helm-0a0a0f?style=flat-square&logo=helm&logoColor=22d3ee" alt="Helm"/> <img src="https://img.shields.io/badge/Terraform-0a0a0f?style=flat-square&logo=terraform&logoColor=22d3ee" alt="Terraform"/> <img src="https://img.shields.io/badge/Prometheus-0a0a0f?style=flat-square&logo=prometheus&logoColor=22d3ee" alt="Prometheus"/> <img src="https://img.shields.io/badge/Nginx-0a0a0f?style=flat-square&logo=nginx&logoColor=22d3ee" alt="Nginx"/> <img src="https://img.shields.io/badge/Linux-0a0a0f?style=flat-square&logo=linux&logoColor=22d3ee" alt="Linux"/>
+
+**Web3**
+
+<img src="https://img.shields.io/badge/Solana-0a0a0f?style=flat-square&logo=solana&logoColor=22d3ee" alt="Solana"/> <img src="https://img.shields.io/badge/Anchor-0a0a0f?style=flat-square" alt="Anchor"/> <img src="https://img.shields.io/badge/Foundry-0a0a0f?style=flat-square" alt="Foundry"/> <img src="https://img.shields.io/badge/XRPL-0a0a0f?style=flat-square&logo=xrp&logoColor=22d3ee" alt="XRPL"/> <img src="https://img.shields.io/badge/web3.py-0a0a0f?style=flat-square" alt="web3.py"/>
 
 Day to day that mostly means Python and TypeScript services, C++ and Rust where latency matters, and Postgres and Redis underneath almost everything.
 
 ---
-
 ## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="25"> Open Source
 
 Contributions to Python, Rust, and Web3 libraries. Two fixes have shipped so far; the rest are open.
