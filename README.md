@@ -1,5 +1,5 @@
 <div align="center">
-  <img height="220" src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif"/>
+  <img width="100%" src="assets/banner.gif" alt="Sachu James, Backend Engineer"/>
 </div>
 
 <h1 align="center">
@@ -28,7 +28,7 @@ Backend engineer based in Kerala, India, working on trading infrastructure, dist
 
 Currently building **DoomVouch**, a tool that checks whether an API's error messages are telling the truth: inject a known failure, read what the app claims went wrong, then verify the claim against evidence.
 
-<img align="right" alt="Coding" width="320" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
+<img align="right" alt="Distributed systems" width="340" src="assets/about.gif">
 
 ### 🎯 What I'm Up To
 - 🔭 Building **trading infrastructure**: matching engines, feed handlers, order books
