@@ -1,12 +1,12 @@
 <div align="center">
-  <img width="100%" src="assets/banner.gif" alt="Sachu James, Backend Engineer"/>
+  <img width="100%" src="assets/banner-v2.gif" alt="Sachu James, Backend Engineer"/>
 </div>
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=600&height=70&duration=4000&lines=Hey+There!+👋;I'm+Sachu+James!;Backend+Engineer;" />
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=600&height=70&duration=4000&lines=Hey+There!+👋;I'm+Sachu+James!;Backend+Engineer;Quant+Developer;HFT+Systems+Builder;" />
 </h1>
 
-<h3 align="center">⚙️ Distributed Systems | Trading Infrastructure | Web3 ⚙️</h3>
+<h3 align="center">⚙️ Distributed Systems | Trading Infrastructure | Quant & HFT | Web3 ⚙️</h3>
 
 <div align="center">
   <a href="https://linkedin.com/in/sachu-li" target="_blank">
