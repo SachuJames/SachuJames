@@ -116,7 +116,6 @@ Contributions to Python, Rust, and Web3 libraries. Two fixes have shipped so far
 
 Open:
 - [Lumiwealth/lumibot#1182](https://github.com/Lumiwealth/lumibot/pull/1182) - Fix stale daily fills after loading minute data
-- [XRPLF/xrpl-py#1058](https://github.com/XRPLF/xrpl-py/pull/1058) - Fail closed on unknown transaction flag names
 - [XRPLF/xrpl-py#1064](https://github.com/XRPLF/xrpl-py/pull/1064) - Add a debug option to submit_and_wait
 - [ApeWorX/web3.py#3891](https://github.com/ApeWorX/web3.py/pull/3891) - Fix AsyncHTTPProvider deadlock on cancelled session-lock acquire
 - [ApeWorX/eth-abi#274](https://github.com/ApeWorX/eth-abi/pull/274) - Make encoding errors subclass ValueError and TypeError
